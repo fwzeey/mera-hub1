@@ -1,0 +1,703 @@
+/* ================== Global Styles ================== */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: #f4f4f4;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    background: rgba(0,0,0,0.7);
+    color: white;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #4CAF50;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* ================== Hero Section ================== */
+.hero, .contact-hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.hero::after, .contact-hero::after {
+    content: '';
+    position: absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.hero-content, .contact-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    margin: 0 auto;
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero-content h1, .contact-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #4CAF50;
+}
+
+.hero-content p, .contact-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* ================== Buttons ================== */
+button, .btn {
+    padding: 15px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+button:hover, .btn:hover {
+    transform: scale(1.05);
+}
+
+/* Hero Button */
+.btn {
+    background: #4CAF50;
+    color: white;
+}
+
+/* Phone Button for Contact Page */
+.phone-btn {
+    display: inline-block;
+    background: #ff5722;
+    color: white;
+    font-size: 20px;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.phone-btn:hover {
+    background: #e64a19;
+    transform: scale(1.05);
+}
+
+/* ================== Features Section ================== */
+.features {
+    padding: 80px 20px;
+    text-align: center;
+    background: #fff;
+}
+
+.features h2 {
+    margin-bottom: 50px;
+    font-size: 36px;
+}
+
+.feature-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #f9f9f9;
+    padding: 30px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+}
+
+/* ================== Contact Form ================== */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+.contact-form button.btn {
+    background: #4CAF50;
+    color: white;
+    font-size: 18px;
+}
+
+/* ================== Footer ================== */
+footer {
+    background: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ================== Animations ================== */
+@keyframes fadeInUp {
+    0% {opacity:0; transform: translateY(30px);}
+    100% {opacity:1; transform: translateY(0);}
+}
+
+/* ================== Responsive ================== */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content h1, .contact-content h1 {
+        font-size: 36px;
+    }
+
+    .feature-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-form input, .contact-form textarea {
+        font-size: 14px;
+    }
+
+    .phone-btn {
+        font-size: 18px;
+    }
+}
+/* About Hero Section */
+.about-hero {
+    height: 50vh;
+    background: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.about-hero::after {
+    content: '';
+    position: absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.6);
+}
+
+.about-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    padding: 0 20px;
+}
+
+.about-content h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.about-content h1 span {
+    color: #4CAF50;
+}
+
+.about-content p {
+    font-size: 18px;
+}
+
+/* Skills Section */
+.skills-section {
+    padding: 80px 20px;
+    text-align: center;
+    background: #f9f9f9;
+}
+
+.skills-section h2 {
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    background: #fff;
+    padding: 25px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+}
+
+.skill-card h3 {
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-content h1 {
+        font-size: 32px;
+    }
+    .skills {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+/* Feedback Button */
+.feedback-btn {
+    background: #2196F3; /* Blue color */
+    margin-bottom: 20px;
+}
+.feedback-btn:hover {
+    background: #1976D2;
+    transform: scale(1.05);
+}
+/* Contact Section Buttons */
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.send-btn {
+    background: #4CAF50;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Feedback Popup with animation */
+.popup {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.popup.show {
+    display: block;
+    opacity: 1;
+}
+
+.popup-content {
+    background: #fff;
+    margin: 10% auto;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 400px;
+    position: relative;
+    text-align: center;
+    transform: translateY(-50px);
+    transition: transform 0.4s ease;
+}
+
+.popup.show .popup-content {
+    transform: translateY(0);
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Feedback Form Inputs */
+#feedbackForm input,
+#feedbackForm textarea,
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+/* Hero Contact Section */
+.contact-hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    padding: 0 20px;
+}
+
+.contact-content {
+    max-width: 600px;
+    animation: fadeInUp 1s ease-out;
+}
+
+.contact-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.contact-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.phone-btn {
+    background: #ff5722;
+    color: white;
+    font-size: 18px;
+    padding: 15px 30px;
+    border-radius: 8px;
+}
+
+.feedback-btn {
+    background: #2196F3;
+    color: white;
+    font-size: 18px;
+    padding: 15px 30px;
+    border-radius: 8px;
+}
+
+.phone-btn:hover { background: #e64a19; transform: scale(1.05); }
+.feedback-btn:hover { background: #1976D2; transform: scale(1.05); }
+
+/* Contact Form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+.send-btn {
+    background: #4CAF50;
+    color: white;
+    font-size: 18px;
+}
+
+/* Feedback Popup */
+.popup {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.popup.show {
+    display: block;
+    opacity: 1;
+}
+
+.popup-content {
+    background: #fff;
+    margin: 10% auto;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    transform: translateY(-50px);
+    transition: transform 0.4s ease;
+}
+
+.popup.show .popup-content {
+    transform: translateY(0);
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    0% {opacity:0; transform: translateY(30px);}
+    100% {opacity:1; transform: translateY(0);}
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-content h1 { font-size: 36px; }
+    .contact-buttons { flex-direction: column; gap: 15px; }
+}
+/* 1. General Setup */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #111; /* Dark background fallback */
+}
+
+/* 2. Contact Hero Section (Background & Centering) */
+.contact-hero {
+    /* Replace URL below with your actual beach image path */
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e'); 
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh; /* Full screen height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 20px;
+}
+
+.contact-content {
+    text-align: center;
+    max-width: 600px; /* Limits width so it doesn't stretch too far */
+    width: 100%;
+}
+
+/* 3. Typography Sizes */
+.contact-content h1 {
+    font-size: 3rem; /* Large size like in screenshot */
+    margin-bottom: 10px;
+}
+
+.contact-content p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* 4. Buttons Layout & Sizing */
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* Space between phone and feedback buttons */
+    margin-bottom: 30px;
+    flex-wrap: wrap; /* Allows wrapping on mobile */
+}
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.2s;
+    color: white;
+    display: inline-block;
+}
+
+.btn:hover {
+    transform: scale(1.05); /* Slight zoom effect */
+}
+
+.phone-btn {
+    background-color: #FF6B35; /* Orange Color */
+}
+
+.feedback-btn {
+    background-color: #2E8BFF; /* Blue Color */
+}
+
+/* 5. Form Input Sizing & Shape */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between inputs */
+}
+
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+    box-sizing: border-box; /* Ensures padding doesn't break width */
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.send-btn {
+    background-color: #4CAF50; /* Green Color */
+    font-size: 1.1rem;
+}
+/* ⭐ Star Rating */
+.star-rating {
+    font-size: 50px; /* BIG stars */
+    cursor: pointer;
+    color: #ccc;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.star {
+    transition: transform 0.2s, color 0.3s;
+}
+
+/* Hover effect */
+.star:hover {
+    transform: scale(1.3);
+}
+
+/* Selected stars */
+.star.active {
+    color: gold;
+    transform: scale(1.2);
+}
+
+/* Optional textarea styling */
+#feedbackMessage {
+    width: 100%;
+    height: 80px;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+}
+/* Floating Button (Bottom Right) */
+.floating-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #4CAF50;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+    z-index: 3000;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.floating-btn:hover {
+    background: #45a049;
+    transform: scale(1.1);
+}
+
+/* Small animation */
+.floating-btn {
+    animation: floatUp 1s ease;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(50px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+.contact-form select {
+    padding: 15px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}

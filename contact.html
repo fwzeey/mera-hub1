@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me - Mohammed Fawzan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Mera Hub</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="contact.html" class="active">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Modern Hero Contact Section -->
+    <section class="contact-hero">
+        <div class="contact-content">
+            <h1>Get in Touch</h1>
+            <p>Reach out via phone, WhatsApp, or send your feedback below.</p>
+
+            <div class="contact-buttons">
+                <!-- Phone -->
+                <a href="tel:+16238413399" class="btn phone-btn">📞 623-841-3399</a>
+
+                <!-- Feedback Button -->
+                <button id="feedbackBtn" class="btn feedback-btn">📝 Give Feedback</button>
+            </div>
+
+            <!-- Contact Form -->
+            <form id="contactForm" class="contact-form">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="messageField" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn send-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Feedback Popup -->
+<div id="feedbackPopup" class="popup">
+    <div class="popup-content">
+        <span id="closePopup" class="close">&times;</span>
+        <h2>Send Your Feedback</h2>
+
+        <form id="feedbackForm">
+            <!-- ⭐ Star Rating -->
+            <div class="star-rating">
+                <span class="star" data-value="1">★</span>
+                <span class="star" data-value="2">★</span>
+                <span class="star" data-value="3">★</span>
+                <span class="star" data-value="4">★</span>
+                <span class="star" data-value="5">★</span>
+            </div>
+
+            <textarea id="feedbackMessage" placeholder="Your Feedback (optional)"></textarea>
+
+            <button type="submit" class="btn">Send Feedback</button>
+        </form>
+    </div>
+</div>
+
+    <footer>
+        <p>© 2026 Mohammed Fawzan</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
